@@ -8,10 +8,10 @@ Please follow the instructions below.
 1. Open command line
 
 Recommendations
-Mac users: Iterm
-Windows users: ???
 
-[Windowsで使えるターミナルとシェルのまとめ](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
+Mac users: [Iterm](https://www.iterm2.com/)
+
+Windows users: [???](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
 
 2. Go to your directory, enter this command to enter directory you want to add *Bizjapan-Website* to.
 
