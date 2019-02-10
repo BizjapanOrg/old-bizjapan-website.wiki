@@ -87,5 +87,3 @@ First push
 ### Reference for bigginers!
 
 [【Mac】Gitの環境構築](https://prog-8.com/blogs/git-preparation-mac)
-
-# FTP Server Setup
