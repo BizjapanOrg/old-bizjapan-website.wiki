@@ -14,15 +14,15 @@ https://prog-8.com/blogs/git-preparation-mac
 
  `mkdir [Repositry-name]`
 
-3 Initial commit
-Set HEAD to your directory
- `git init` 
-First empty commit
- `git commit --allow-empty -m "first commit"` 
-First push
- `git push origin master`
+3. Initial commit
+   Set HEAD to your directory
+   `git init` 
+   First empty commit
+   `git commit --allow-empty -m "first commit"` 
+   First push
+   `git push origin master`
 
-4 Check github. If your commit was shown on the top page, you're ready to use!
+4. Check github. If your commit was shown on the top page, you're ready to use!
 
 # FTP Server Setup
 
