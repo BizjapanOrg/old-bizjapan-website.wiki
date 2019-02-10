@@ -1,12 +1,16 @@
-Welcome to the Bizjapan-Website code!
-
+Welcome to the Bizjapan-Website developers community!
 Please follow the instructions below.
 
-# How to install git in your PC
+# How to install git on your PC
 
 ### Deploy your first commit to Bizjapan-Website.
 
-1. Open commandline（If you have, Iterm）.
+1. Open command line
+Recommendations
+Mac users: Iterm
+Windows users: ???
+> References
+> [Windowsで使えるターミナルとシェルのまとめ](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
 
 2. Go to your directory, enter this command to enter directory you want to add `Bizjapan-Website` to.
 `$cd [Repositry-name]`
@@ -26,7 +30,8 @@ Please follow the instructions below.
 
 `git config --global core.quotepath false`
 
-> [Reference](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
+> Reference
+> [Gitをインストールしたら真っ先にやっておくべき初期設定](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
 
 4. Create SSH Key
 `mkdir ~/.ssh`
@@ -43,6 +48,10 @@ Check if it is active.
 
 If the message below appeared, success!
 `Hi {yourname}! You've successfully authenticated, but GitHub does not provide shell access.` 
+
+> References
+> [[備忘] 複数Githubアカウントでssh接続設定(config)を使い分ける手順
+](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
 
 6. Clone remote repository to local repository.
 
@@ -69,9 +78,13 @@ First push
 
 `git push origin master`
 
+> Reference
+> [Gitの最初のコミットは空コミットにしよう](https://qiita.com/NorsteinBekkler/items/b2418cd5e14a52189d19)
+
 8. Check github. If your commit was shown on the top page, you're ready to use!
 
 ### References for bigginers!
-https://prog-8.com/blogs/git-preparation-mac
+
+[【Mac】Gitの環境構築](https://prog-8.com/blogs/git-preparation-mac)
 
 # FTP Server Setup
