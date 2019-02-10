@@ -11,8 +11,6 @@ Recommendations
 Mac users: Iterm
 Windows users: ???
 
-> Reference
-
 > [Windowsで使えるターミナルとシェルのまとめ](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
 
 2. Go to your directory, enter this command to enter directory you want to add *Bizjapan-Website* to.
@@ -35,7 +33,6 @@ Windows users: ???
 
 `git config --global core.quotepath false`
 
-> Reference
 > [Gitをインストールしたら真っ先にやっておくべき初期設定](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
 
 4. Create SSH Key
@@ -54,8 +51,6 @@ Check if it is active.
 
 If the message below appeared, success!
 `Hi {yourname}! You've successfully authenticated, but GitHub does not provide shell access.` 
-
-> Reference
 
 > [[備忘] 複数Githubアカウントでssh接続設定(config)を使い分ける手順
 ](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
@@ -84,8 +79,6 @@ First empty commit
 First push
 
 `git push origin master`
-
-> Reference
 
 > [Gitの最初のコミットは空コミットにしよう](https://qiita.com/NorsteinBekkler/items/b2418cd5e14a52189d19)
 
