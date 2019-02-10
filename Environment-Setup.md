@@ -10,12 +10,14 @@ Please follow the instructions below.
 Recommendations
 Mac users: Iterm
 Windows users: ???
-> References
+
+> Reference
+
 > [Windowsで使えるターミナルとシェルのまとめ](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
 
-2. Go to your directory, enter this command to enter directory you want to add `Bizjapan-Website` to.
+2. Go to your directory, enter this command to enter directory you want to add *Bizjapan-Website* to.
 
-`$cd [Repositry-name]`
+`cd [Repositry-name]`
 
 3. Github setups
 
@@ -53,7 +55,8 @@ Check if it is active.
 If the message below appeared, success!
 `Hi {yourname}! You've successfully authenticated, but GitHub does not provide shell access.` 
 
-> References
+> Reference
+
 > [[備忘] 複数Githubアカウントでssh接続設定(config)を使い分ける手順
 ](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
 
@@ -83,11 +86,12 @@ First push
 `git push origin master`
 
 > Reference
+
 > [Gitの最初のコミットは空コミットにしよう](https://qiita.com/NorsteinBekkler/items/b2418cd5e14a52189d19)
 
 8. Check github. If your commit was shown on the top page, you're ready to use!
 
-### References for bigginers!
+### Reference for bigginers!
 
 [【Mac】Gitの環境構築](https://prog-8.com/blogs/git-preparation-mac)
 
