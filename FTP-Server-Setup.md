@@ -1,1 +1,1 @@
-星野朋美よろしく！
+https://cyberduck.io/
