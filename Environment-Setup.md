@@ -60,6 +60,7 @@ git remote add origin git@github.com:hirkame/Bizjapan-Website.git
 ```
 
 Check if git url is set properly.
+
 `git config remote.origin.url`
 
 7. Initial commit
