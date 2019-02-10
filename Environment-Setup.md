@@ -38,6 +38,7 @@ ssh-keygen -t rsa -C {Githubメールアドレス} -f {作成する鍵の名前}
 Just press enter when asked for passcode.
 
 5. Adding a new SSH key to your GitHub account
+
 [Follow this instruction](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
 Check if it is active.
