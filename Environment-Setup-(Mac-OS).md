@@ -7,7 +7,9 @@ Please follow the instructions below.
 https://prog-8.com/blogs/git-preparation-mac
 
 2. Let's deploy your first commit to Bizjapan-Website.
+
 2.1. Open commandline.
+
 2.2. Go to your home directory, enter this command to create a new directory.
 
  `mkdir [Repositry-name]`
