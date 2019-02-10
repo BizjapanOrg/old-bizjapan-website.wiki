@@ -6,6 +6,7 @@ Please follow the instructions below.
 ### Deploy your first commit to Bizjapan-Website.
 
 1. Open command line
+
 Recommendations
 Mac users: Iterm
 Windows users: ???
@@ -13,9 +14,11 @@ Windows users: ???
 > [Windowsで使えるターミナルとシェルのまとめ](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
 
 2. Go to your directory, enter this command to enter directory you want to add `Bizjapan-Website` to.
+
 `$cd [Repositry-name]`
 
 3. Github setups
+
 `git config --global user.name "Your-First-name Your-Family-name"`
 
 `git config --global user.email "yourname@example.com"`
@@ -34,6 +37,7 @@ Windows users: ???
 > [Gitをインストールしたら真っ先にやっておくべき初期設定](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
 
 4. Create SSH Key
+
 `mkdir ~/.ssh`
 
 `cd .ssh`
