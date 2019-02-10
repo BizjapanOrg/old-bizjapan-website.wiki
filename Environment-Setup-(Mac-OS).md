@@ -4,7 +4,9 @@ Please follow the instructions below.
 
 # How to use Git on your PC
 <ol>
-	<li>Open Command line. I recommend useing `iterm`</li>
+	<li>Open Command line. I recommend useing iterm
+***
+</li>
 </ol>
 
 <ol>
