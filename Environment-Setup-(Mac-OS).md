@@ -3,7 +3,13 @@ Welcome to the Bizjapan-Website code!
 Please follow the instructions below.
 
 # How to use Git on your PC
+<ol>
+	<li>Open Command line. I recommend useing `iterm`</li>
+</ol>
 
+<ol>
+	<li>Create a new directory on the command line</li>
+</ol>
 <ol>
 	<li>Create a new repository on the command line</li>
 </ol>
