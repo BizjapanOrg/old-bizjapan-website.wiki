@@ -20,17 +20,11 @@ Windows users: ???
 3. Github setups
 
 `git config --global user.name "Your-First-name Your-Family-name"`
-
 `git config --global user.email "yourname@example.com"`
-
 `git config --global color.diff auto`
-
 `git config --global color.status auto`
-
 `git config --global color.branch auto`
-
 `git config --global core.precomposeunicode true`
-
 `git config --global core.quotepath false`
 
 > [Gitをインストールしたら真っ先にやっておくべき初期設定](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
