@@ -11,7 +11,7 @@ Recommendations
 Mac users: Iterm
 Windows users: ???
 
-> [Windowsで使えるターミナルとシェルのまとめ](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
+[Windowsで使えるターミナルとシェルのまとめ](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
 
 2. Go to your directory, enter this command to enter directory you want to add *Bizjapan-Website* to.
 
@@ -28,7 +28,7 @@ git config --global core.precomposeunicode true
 git config --global core.quotepath false
 ```
 
-> [Gitをインストールしたら真っ先にやっておくべき初期設定](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
+[Gitをインストールしたら真っ先にやっておくべき初期設定](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
 
 4. Create SSH Key
 
@@ -42,12 +42,14 @@ Just press enter when asked for passcode.
 5. [Adding a new SSH key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
 Check if it is active.
+
 `ssh -T git@github.com`
 
 If the message below appeared, success!
+
 `Hi {yourname}! You've successfully authenticated, but GitHub does not provide shell access.` 
 
-> [[備忘] 複数Githubアカウントでssh接続設定(config)を使い分ける手順
+[[備忘] 複数Githubアカウントでssh接続設定(config)を使い分ける手順
 ](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
 
 6. Clone remote repository to local repository.
@@ -69,7 +71,7 @@ git commit --allow-empty -m "first commit"
 git push origin master
 ```
 
-> [Gitの最初のコミットは空コミットにしよう](https://qiita.com/NorsteinBekkler/items/b2418cd5e14a52189d19)
+[Gitの最初のコミットは空コミットにしよう](https://qiita.com/NorsteinBekkler/items/b2418cd5e14a52189d19)
 
 8. Check github. If your commit was shown on the top page, you're ready to use!
 
