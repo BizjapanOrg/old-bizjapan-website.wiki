@@ -25,18 +25,19 @@ git config --global color.diff auto
 git config --global color.status auto
 git config --global color.branch auto
 git config --global core.precomposeunicode true
-git config --global core.quotepath false```
+git config --global core.quotepath false
+```
 
 > [Gitをインストールしたら真っ先にやっておくべき初期設定](https://qiita.com/wnoguchi/items/f7358a227dfe2640cce3)
 
 4. Create SSH Key
 
-`mkdir ~/.ssh`
+```mkdir ~/.ssh
+cd .ssh
+ssh-keygen -t rsa -C {Githubメールアドレス} -f {作成する鍵の名前}
+```
 
-`cd .ssh`
-
-`ssh-keygen -t rsa -C {Githubメールアドレス} -f {作成する鍵の名前}`
-Just press enter when asked for  
+Just press enter when asked for passcode.
 
 5. [Adding a new SSH key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
@@ -51,11 +52,10 @@ If the message below appeared, success!
 
 6. Clone remote repository to local repository.
 
-`git clone git@github.com:hirkame/Bizjapan-Website.git`
-
-`cd Bizjapan-Website`
-
-`git remote add origin git@github.com:hirkame/Bizjapan-Website.git`
+```git clone git@github.com:hirkame/Bizjapan-Website.git
+cd Bizjapan-Website
+git remote add origin git@github.com:hirkame/Bizjapan-Website.git
+```
 
 Check if git url is set properly.
 `git config remote.origin.url`
@@ -64,15 +64,10 @@ Check if git url is set properly.
 
 Set HEAD to your directory
 
-`git init` 
-
-First empty commit
-
-`git commit --allow-empty -m "first commit"` 
-
-First push
-
-`git push origin master`
+```git init
+git commit --allow-empty -m "first commit"
+git push origin master
+```
 
 > [Gitの最初のコミットは空コミットにしよう](https://qiita.com/NorsteinBekkler/items/b2418cd5e14a52189d19)
 
