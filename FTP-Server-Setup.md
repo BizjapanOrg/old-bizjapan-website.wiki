@@ -4,8 +4,8 @@ Please follow the instructions below.
 
 # How to set up FTP server on your PC
 
-1. Install Cyberduck(https://cyberduck.io/).
-（参考）【初心者向け】Cyberduckの使い方https://techacademy.jp/magazine/1668
+1. Install [Cyberduck](https://cyberduck.io/).
+[（参考）【初心者向け】Cyberduckの使い方](https://techacademy.jp/magazine/1668)
 If you cannot install Cyberduck, FileZilla(https://filezilla-project.org/) also works.
 
 2.Start the software and click new connection at the upper left.
