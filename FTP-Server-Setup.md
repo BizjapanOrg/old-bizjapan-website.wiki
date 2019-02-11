@@ -13,10 +13,10 @@ Please follow the instructions below.
 If you cannot install Cyberduck, [FileZilla](https://filezilla-project.org/) also works.
 
 
-2.Start the software and click new connection at the upper left.
+2. Start the software and click new connection at the upper left.
   
 
-3.Input the items below.
+3. Input the items below.
 Host:users572.lolipop.jp
 
 User:lolipop.jp-4594ff2a05c47cb4
@@ -26,7 +26,7 @@ Password:bizjapan2018
 And click "Connect"
 
 
-4.select "Action" at the top and select "Upload"
+4. Select "Action" at the top and select "Upload"
 
 If you can proceed to this step, you're ready to use!
 
