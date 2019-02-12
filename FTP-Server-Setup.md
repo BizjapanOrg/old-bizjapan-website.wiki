@@ -16,12 +16,7 @@ If you cannot install Cyberduck, [FileZilla](https://filezilla-project.org/) als
 2. Start the software and click new connection at the upper left.
   
 
-3. Input the items below.
-Host:users572.lolipop.jp
-
-User:lolipop.jp-4594ff2a05c47cb4
-
-Password:bizjapan2018
+3. Ask Hiroki, Takumi, Hitomi or Tomomi what Host, User, and Password are and input these items.
 
 And click "Connect"
 
