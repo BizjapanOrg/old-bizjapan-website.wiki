@@ -14,6 +14,7 @@ git push origin "自分のいるbranch名"
 ```
 
 pull request
+image::https://gyazo.com/1b8f27aebe1a5b4ea4e7ce503a667ff1[pull request]
 
 merge承認されるのを待つ！
 
